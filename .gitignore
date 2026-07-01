@@ -1,0 +1,18 @@
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+
+# --- Entorno / editores ---
+.env
+.vscode/
+.idea/
+.DS_Store
